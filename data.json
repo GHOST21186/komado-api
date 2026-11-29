@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-11-29T14:53:59.755Z",
+  "updatedAt": "2026-11-29T23:37:43.010Z",
   "flights": [
     {
-      "route": "KGL → DXB",
+      "route": "KGL-DXB",
       "origin": "KGL",
       "destination": "DXB",
       "airline": "RwandAir / Emirates",
-      "currentPriceUSD": 0,
+      "currentPriceUSD": 625,
       "previousPriceUSD": 665,
-      "changeUSD": -665,
-      "changePct": -100,
+      "changeUSD": -40,
+      "changePct": -6,
       "trend": "down",
-      "status": "BLOCKED",
+      "status": "SUCCESS",
       "history": [
         {
-          "date": "2026-11-20",
-          "price": 916
+          "date": "2026-11-21",
+          "price": 896
         },
         {
-          "date": "2026-11-21",
-          "price": 876
+          "date": "2026-11-22",
+          "price": 900
         },
         {
           "date": "2026-11-22",
           "price": 880
         },
         {
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "price": 860
         },
         {
-          "date": "2026-11-23",
-          "price": 840
+          "date": "2026-11-24",
+          "price": 871
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "price": 851
         },
         {
           "date": "2026-11-25",
-          "price": 831
-        },
-        {
-          "date": "2026-11-25",
-          "price": 840
+          "price": 860
         },
         {
           "date": "2026-11-26",
-          "price": 747
+          "price": 767
         },
         {
           "date": "2026-11-26",
-          "price": 720
+          "price": 740
         },
         {
           "date": "2026-11-27",
-          "price": 700
+          "price": 720
+        },
+        {
+          "date": "2026-11-28",
+          "price": 705
         },
         {
           "date": "2026-11-28",
@@ -66,288 +66,288 @@
           "price": 665
         },
         {
-          "date": "2026-11-28",
-          "price": 645
+          "date": "2026-11-29",
+          "price": 625
         }
       ]
     },
     {
-      "route": "KGL → LHR",
+      "route": "KGL-LHR",
       "origin": "KGL",
       "destination": "LHR",
       "airline": "RwandAir / British Airways",
       "currentPriceUSD": 0,
-      "previousPriceUSD": 953,
-      "changeUSD": -953,
+      "previousPriceUSD": 973,
+      "changeUSD": -973,
       "changePct": -100,
       "trend": "down",
       "status": "BLOCKED",
       "history": [
         {
           "date": "2026-11-20",
-          "price": 1347
+          "price": 1367
         },
         {
           "date": "2026-11-20",
-          "price": 1326
+          "price": 1346
+        },
+        {
+          "date": "2026-11-21",
+          "price": 1146
         },
         {
           "date": "2026-11-21",
           "price": 1126
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "price": 1106
         },
         {
-          "date": "2026-11-22",
-          "price": 1086
-        },
-        {
           "date": "2026-11-23",
-          "price": 1364
+          "price": 1384
         },
         {
           "date": "2026-11-24",
-          "price": 1163
+          "price": 1183
         },
         {
           "date": "2026-11-25",
-          "price": 1238
+          "price": 1258
         },
         {
           "date": "2026-11-25",
-          "price": 1006
+          "price": 1026
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1241
         },
         {
           "date": "2026-11-26",
           "price": 1221
         },
         {
-          "date": "2026-11-26",
-          "price": 1201
-        },
-        {
           "date": "2026-11-27",
-          "price": 1240
+          "price": 1260
         },
         {
           "date": "2026-11-28",
-          "price": 953
+          "price": 973
         },
         {
           "date": "2026-11-28",
-          "price": 913
+          "price": 933
         }
       ]
     },
     {
-      "route": "KGL → BRU",
+      "route": "KGL-BRU",
       "origin": "KGL",
       "destination": "BRU",
       "airline": "Brussels Airlines",
-      "currentPriceUSD": 0,
-      "previousPriceUSD": 867,
-      "changeUSD": -867,
-      "changePct": -100,
-      "trend": "down",
-      "status": "BLOCKED",
+      "currentPriceUSD": 1096,
+      "previousPriceUSD": 847,
+      "changeUSD": 249,
+      "changePct": 29.4,
+      "trend": "up",
+      "status": "SUCCESS",
       "history": [
         {
           "date": "2026-11-21",
           "price": 870
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "price": 850
         },
         {
           "date": "2026-11-22",
-          "price": 830
-        },
-        {
-          "date": "2026-11-22",
-          "price": 1115
+          "price": 1135
         },
         {
           "date": "2026-11-23",
-          "price": 794
+          "price": 814
         },
         {
           "date": "2026-11-24",
-          "price": 1006
+          "price": 1026
+        },
+        {
+          "date": "2026-11-25",
+          "price": 750
         },
         {
           "date": "2026-11-25",
           "price": 730
         },
         {
-          "date": "2026-11-25",
-          "price": 710
+          "date": "2026-11-26",
+          "price": 1087
         },
         {
           "date": "2026-11-26",
-          "price": 1067
-        },
-        {
-          "date": "2026-11-26",
-          "price": 1048
+          "price": 1068
         },
         {
           "date": "2026-11-27",
-          "price": 1170
+          "price": 1190
         },
         {
           "date": "2026-11-27",
-          "price": 1149
+          "price": 1169
         },
         {
           "date": "2026-11-28",
-          "price": 867
+          "price": 887
         },
         {
           "date": "2026-11-28",
-          "price": 827
+          "price": 847
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1096
         }
       ]
     },
     {
-      "route": "KGL → NBO",
+      "route": "KGL-NBO",
       "origin": "KGL",
       "destination": "NBO",
       "airline": "RwandAir / Kenya Airways",
-      "currentPriceUSD": 0,
-      "previousPriceUSD": 511,
-      "changeUSD": -511,
-      "changePct": -100,
+      "currentPriceUSD": 450,
+      "previousPriceUSD": 491,
+      "changeUSD": -41,
+      "changePct": -8.4,
       "trend": "down",
-      "status": "BLOCKED",
+      "status": "SUCCESS",
       "history": [
         {
           "date": "2026-11-20",
           "price": 812
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-21",
           "price": 792
         },
         {
-          "date": "2026-11-21",
-          "price": 772
+          "date": "2026-11-22",
+          "price": 752
         },
         {
           "date": "2026-11-22",
           "price": 732
         },
         {
-          "date": "2026-11-22",
-          "price": 712
-        },
-        {
           "date": "2026-11-23",
-          "price": 693
+          "price": 713
         },
         {
           "date": "2026-11-24",
+          "price": 671
+        },
+        {
+          "date": "2026-11-25",
           "price": 651
         },
         {
           "date": "2026-11-25",
-          "price": 631
-        },
-        {
-          "date": "2026-11-25",
-          "price": 610
+          "price": 630
         },
         {
           "date": "2026-11-26",
-          "price": 576
+          "price": 596
+        },
+        {
+          "date": "2026-11-27",
+          "price": 555
         },
         {
           "date": "2026-11-27",
           "price": 535
         },
         {
-          "date": "2026-11-27",
-          "price": 515
+          "date": "2026-11-28",
+          "price": 531
         },
         {
           "date": "2026-11-28",
-          "price": 511
+          "price": 491
         },
         {
-          "date": "2026-11-28",
-          "price": 471
+          "date": "2026-11-29",
+          "price": 450
         }
       ]
     },
     {
-      "route": "KGL → JNB",
+      "route": "KGL-JNB",
       "origin": "KGL",
       "destination": "JNB",
       "airline": "RwandAir / South African",
-      "currentPriceUSD": 0,
-      "previousPriceUSD": 514,
-      "changeUSD": -514,
-      "changePct": -100,
+      "currentPriceUSD": 423,
+      "previousPriceUSD": 577,
+      "changeUSD": -154,
+      "changePct": -26.7,
       "trend": "down",
-      "status": "BLOCKED",
+      "status": "SUCCESS",
       "history": [
         {
           "date": "2026-11-18",
           "price": 814
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-19",
           "price": 794
         },
         {
-          "date": "2026-11-19",
-          "price": 774
-        },
-        {
           "date": "2026-11-20",
-          "price": 733
+          "price": 753
         },
         {
           "date": "2026-11-21",
-          "price": 680
+          "price": 700
         },
         {
           "date": "2026-11-23",
-          "price": 666
+          "price": 686
         },
         {
           "date": "2026-11-24",
-          "price": 658
+          "price": 678
         },
         {
           "date": "2026-11-25",
-          "price": 689
+          "price": 709
         },
         {
           "date": "2026-11-25",
-          "price": 668
+          "price": 688
         },
         {
           "date": "2026-11-26",
-          "price": 509
+          "price": 529
         },
         {
           "date": "2026-11-26",
-          "price": 490
+          "price": 510
         },
         {
           "date": "2026-11-28",
-          "price": 532
+          "price": 552
         },
         {
           "date": "2026-11-28",
-          "price": 514
+          "price": 534
         },
         {
           "date": "2026-11-28",
-          "price": 557
+          "price": 577
+        },
+        {
+          "date": "2026-11-29",
+          "price": 423
         }
       ]
     }
